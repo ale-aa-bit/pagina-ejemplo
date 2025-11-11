@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BikeZone 🚴‍♂️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">Bicicletas</div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#bicicletas">Bicicletas</a></li>
+        <li><a href="#ebikes">E-Bikes</a></li>
+        <li><a href="#accesorios">Accesorios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-container">
+      <input type="text" placeholder="Buscar..." />
+    </div>
+
+    <!-- Botón de menú para móviles -->
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="hero-text">
+      <h1>Explora la montaña con estilo</h1>
+      <p>Encuentra tu próxima aventura sobre ruedas</p>
+      <button data-target="bicicletas">Ver Bicicletas</button>
+    </div>
+  </section>
+
+  <!-- CATEGORÍAS -->
+  <section id="bicicletas" class="categorias">
+    <h2>CATEGORÍAS</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="imagen.jpg" alt="Montaña">
+        <h3>Montaña</h3>
+        <p>Perfecta para senderos difíciles y aventuras al aire libre.</p>
+        <button class="ver-mas">Ver más</button>
+        <div class="extra-info">Santa Cruz v10, suspension fox 210mm, cuadro en fibra de carbon, a tope de gama.</div>
+      </div>
+
+      <div class="card">
+        <img src="cann.jpg" alt="Ruta">
+        <h3>Ruta</h3>
+        <p>Ideal para velocidad y largas distancias en carretera.</p>
+        <button class="ver-mas">Ver más</button>
+        <div class="extra-info">Diseñadas para rendimiento aerodinámico y alta eficiencia.</div>
+      </div>
+
+      <div class="card">
+        <img src="urbano.jpg" alt="Urbana">
+        <h3>Urbana</h3>
+        <p>Comodidad y estilo para moverte por la ciudad.</p>
+        <button class="ver-mas">Ver más</button>
+        <div class="extra-info">Ligera, plegable y con accesorios para la movilidad urbana.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- E-BIKES -->
+  <section id="ebikes" class="seccion">
+    <h2>E-BIKES DESTACADAS</h2>
+    <p>Modelos eléctricos para todos los terrenos.</p>
+    <button class="ver-mas" data-target="ebikes">Ver más</button>
+    <div class="extra-info">
+      <p>Nuestras e-bikes cuentan con autonomía de hasta 120 km, motores de alto torque y sistemas inteligentes de asistencia.</p>
+    </div>
+  </section>
+
+  <!-- ACCESORIOS -->
+  <section id="accesorios" class="seccion">
+    <h2>ACCESORIOS</h2>
+    <p>Encuentra cascos, luces, herramientas y más.</p>
+    <button class="ver-mas" data-target="accesorios">Ver más</button>
+    <div class="extra-info">
+      <p>Tenemos una amplia gama de accesorios premium para ciclistas: cascos certificados, luces LED, mochilas, guantes y herramientas portátiles.</p>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="seccion contacto">
+    <h2>CONTÁCTANOS</h2>
+    <p>¿Tienes dudas? Escríbenos y te ayudamos.</p>
+    <form class="contact-form">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Tu mensaje"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 BikeZone - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
